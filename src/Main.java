@@ -44,12 +44,12 @@ public class Main {
         }
 
         // methods are called here
-       /* hello();
+       hello();
         sayBye();
         int result = add(1,2);
         System.out.println(result);
         int answer = mutiplication(3,3);
-        System.out.println(answer);*/
+        System.out.println(answer);
 
         // Close scanner to prevent memory leaks
         scanner.close();
