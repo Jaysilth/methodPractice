@@ -12,8 +12,8 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
 
         // Ask user to choose the type of number
-        System.out.print("enter 1 for whole number:\n ");
-        System.out.print("enter 2 for decimal number: ");
+        System.out.print("enter 1 for whole number or 2 for decimal number: ");
+
 
         // Store user's choice
         int choice = scanner.nextInt();
@@ -36,20 +36,30 @@ public class Main {
             double result = square(a);
 
             // Print result formatted to 2 decimal places
-            System.out.printf("square is: %.2f", result);
+            System.out.printf("\n The square is: %.2f", result);
 
             // If user enters an invalid option
         } else {
             System.out.println("invalid choice");
         }
 
-        // methods are called here
-       hello();
-        sayBye();
+        //  other methods are called here
+       hello();// hello method
+
         int result = add(1,2);
-        System.out.println(result);
+        System.out.println(result);// addition method
+
+        sayBye();// bye method
+
+        Scanner scanner1 = new Scanner(System.in);
+        System.out.print("enter name: ");
+        String userName = scanner1.nextLine();
+        introduce(userName); // introduce method
+
+
         int answer = mutiplication(3,3);
-        System.out.println(answer);
+        System.out.println(answer); // multiplication method
+
 
         // Close scanner to prevent memory leaks
         scanner.close();
@@ -59,9 +69,20 @@ public class Main {
     // METHODS SECTION
     // ===============================
 
+
+    // Squares an integer
+    static int square(int a){
+        return a * a;
+    }
+
+    // Squares a decimal number (method overloading)
+    static double square(double a){
+        return a * a;
+    }
+
     // Prints a greeting message
     static void hello(){
-        System.out.println("Yo wagwan, I am Charles");
+        System.out.println("\nYo wagwan, I am Charles");
     }
 
     // Adds two integers and returns the result
@@ -84,13 +105,5 @@ public class Main {
         return a * b;
     }
 
-    // Squares an integer
-    static int square(int a){
-        return a * a;
-    }
 
-    // Squares a decimal number (method overloading)
-    static double square(double a){
-        return a * a;
-    }
 }
