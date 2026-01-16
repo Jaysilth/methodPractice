@@ -44,6 +44,7 @@ public class Main {
         }
 
         //  other methods are called here
+        // feel free to comment out others to see hoe each of them work
        hello();// hello method
 
         int result = add(1,2);
