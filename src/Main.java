@@ -1,4 +1,4 @@
-import java.util.Scanner; // Import Scanner class to collect user input
+import java.util.Scanner;
 
 public class Main {
 
@@ -42,6 +42,14 @@ public class Main {
         } else {
             System.out.println("invalid choice");
         }
+
+        // methods are called here
+       /* hello();
+        sayBye();
+        int result = add(1,2);
+        System.out.println(result);
+        int answer = mutiplication(3,3);
+        System.out.println(answer);*/
 
         // Close scanner to prevent memory leaks
         scanner.close();
